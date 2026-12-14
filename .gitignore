@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/dataset/*.npz
+/data/models/*.pt
